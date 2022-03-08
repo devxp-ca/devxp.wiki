@@ -3,3 +3,39 @@
 But there's a problem: the HashiCorp Configuration Language (HCL). Go ahead, take a look at the [Terraform registry](https://registry.terraform.io/) and whatever tutorials you can find on the web and try to get a working configuration file setup for your project. Maybe you are a DevOps guru who constantly keeps up with the ever changing state of cloud services, and Terraform's configuration options make perfect sense to you, in that case, more power to you! On the off chance, however, that you are new to Terraform, or you just haven't had a decade or so to learn all there is to learn in the DevOps world, we are here for you!
 
 The solution is DevXP, we make it easy for you to create working Terraform configuration files in under a minute. That way, you get all the benefits of Terraform mentioned above without having to struggle through the early stages of learning the tool and language. DevXP provides you with a jumping off point to springboard your development.
+
+# Providers
+> Cloud service providers are companies that establish public clouds, manage private clouds, or offer on-demand cloud computing components (also known as cloud computing services) like Infrastructure-as-a-Service (IaaS), Platform-as-a-Service (PaaS), and Software-as-a-Service(SaaS). Cloud services can reduce business process costs when compared to on-premise IT.
+
+> Using a cloud provider is a helpful way to access computing services that you would otherwise have to provide on your own, such as:
+> - Infrastructure: The foundation of every computing environment. This infrastructure could include networks, database services, data management, data storage (known in this context as cloud storage), servers (cloud is the basis for serverless computing), and virtualization.
+> - Platforms: The tools needed to create and deploy applications. These platforms could include operating systems like Linux®, middleware, and runtime environments.
+> - Software: Ready-to-use applications. This software could be custom or standard applications provided by independent service providers.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- [RedHat](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-providers)
+
+DevXP supports services from three of the biggest cloud service providers out there: Amazon, Google, and Microsoft. These services are delivered through their respective cloud service platforms: Amazon Web Services, Google Cloud Platform, and Microsoft Azure.
+# Resources
+
+This section aims to explain what a resource is, and give details about the resources that are configurable through DevXP.
+
+Terraform uses the term _resource_ as a generic term for most cloud services. An EC2 server or a lambda function from AWS are examples of resources.
+
+[Microsoft Azure](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/overview) defines a resource in the following way:
+
+> A manageable item that is available through Azure. Virtual machines, storage accounts, web apps, databases, and virtual networks are examples of resources. Resource groups, subscriptions, management groups, and tags are also examples of resources.
+
+
+## Supported Resources
+
+Here is a list of the resources currently supported by DevXP. Please contact one of the authors if there are specific resources you would like to see in the future:
+- AWS
+  - EC2
+  - S3
+  - Lambda Functions
+  - DynamoDB
+- GCP
+  - GCE
+  - Google Storage Bucket
+- Azure (Currently Unsupported)
+
