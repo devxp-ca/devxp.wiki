@@ -64,17 +64,44 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 #### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
+> Amazon Simple Storage Service (Amazon S3) is an object storage service that offers industry-leading scalability, data availability, security, and performance. Customers of all sizes and industries can use Amazon S3 to store and protect any amount of data for a range of use cases, such as data lakes, websites, mobile applications, backup and restore, archive, enterprise applications, IoT devices, and big data analytics. Amazon S3 provides management features so that you can optimize, organize, and configure access to your data to meet your specific business, organizational, and compliance requirements.
+
+S3 is a general purpose storage service that focuses on flexibility.
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#s3)
+
 #### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
+
+> Lambda is a compute service that lets you run code without provisioning or managing servers. Lambda runs your code on a high-availability compute infrastructure and performs all of the administration of the compute resources, including server and operating system maintenance, capacity provisioning and automatic scaling, code monitoring and logging. With Lambda, you can run code for virtually any type of application or backend service. All you need to do is supply your code in one of the languages that Lambda supports.
+
+Essentially, you write a function, package it up the way Amazon has specified, and then you can set it up to run whenever a user makes a specified request. You are only charged for the time that your function runs.
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#lambda-functions)
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
+
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#glacier-vault)
+
 #### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
+
+
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#dynamo-db)
 
 ---
 ### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
 
 #### [GCE](https://cloud.google.com/compute/docs/)
+
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#gce)
+
 #### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
+
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#google-storage-bucket)
 
 ---
 ### [Microsoft Azure](https://azure.microsoft.com/en-us/)
