@@ -19,17 +19,70 @@ It is always useful to start by identifying your goal. Perhaps you are like Dave
 - [x] Familiarize yourself with the [core workflow](https://www.terraform.io/intro/core-workflow) commands. Run `terraform -help` to get a list of commands. The main commands are init, plan, apply, and destroy.
 - [x] Configure credentials so that Terraform knows what account to deploy the resources to (and so the cloud service provider knows who to bill!). There are multiple [ways to do this](https://blog.knoldus.com/add-aws-credentials-in-terraform/) (a good initial technique is to pass them as environment variables), so long as you are careful not to let your credentials leak into your repository or any other public files.
 - [x] Now you are ready to create a terraform configuration file using DevXP!
+
 ## Terraform Resource Configuration
 
 This section describes the required configuration parameters associated with each supported resource for terraform. To learn more about the resources themselves, please visit the [supported resources](https://github.com/devxp-ca/devxp/wiki/Terraform#supported-resources) section in the Terraform page of the wiki.
+- [General Configuration](#general-configuration)
+  - [Secure](#secure)
+  - [SSH](#ssh)
+  - [Inbound Web Traffic](#inbound-web-traffic)
+  - [Outbound Web Traffic](#outbound-web-traffic)
+  - [Network Load Balancing](#network-load-balancing)
+- [AWS](#amazon-web-services)
+  - [EC2](#ec2)
+  - [S3](#s3)
+  - [Lambda Functions](#lambda-functions)
+  - [Glacier Vault](#glacier-vault)
+  - [Dynamo DB](#dynamo-db)
+- [GCP](#google-cloud-platform)
+  - [GCE](#gce)
+  - [Google Storage Bucket](#google-storage-bucket)
+- [Azure](#microsoft-azure) (Coming Soon!)
 
-- AWS
-  - EC2
-  - S3
-  - Lambda Functions
-  - Glacier Vault
-  - Dynamo DB
-- GCP
-  - GCE
-  - Google Storage Bucket
-- Azure (Coming Soon!)
+---
+### General Configuration
+
+#### Secure
+#### SSH
+#### Inbound Web Traffic
+#### Outbound Web Traffic
+#### Network Load Balancing
+
+
+---
+### [Amazon Web Services](https://aws.amazon.com/)
+
+#### [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+
+
+
+#### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+
+
+
+#### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
+
+
+
+#### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
+
+
+#### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
+
+
+---
+### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
+
+#### [GCE](https://cloud.google.com/compute/docs/)
+
+
+
+#### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
+
+
+---
+### [Microsoft Azure](https://azure.microsoft.com/en-us/)
+
+
+Support for Microsoft Azure features is on its way!
