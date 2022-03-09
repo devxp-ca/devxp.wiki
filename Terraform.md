@@ -55,7 +55,13 @@ For more information on how to configure these resources through DevXP, please r
 ### [Amazon Web Services](https://aws.amazon.com/)
 
 #### [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
-Example text to see the size
+
+> Amazon Elastic Compute Cloud (Amazon EC2) provides scalable computing capacity in the Amazon Web Services (AWS) Cloud. Using Amazon EC2 eliminates your need to invest in hardware up front, so you can develop and deploy applications faster. You can use Amazon EC2 to launch as many or as few virtual servers as you need, configure security and networking, and manage storage. Amazon EC2 enables you to scale up or down to handle changes in requirements or spikes in popularity, reducing your need to forecast traffic.
+
+Essentially EC2 is a virtual machine of any size and specification you may desire. It is hosted on Amazon's servers and is the foundation of your computational needs when it comes to cloud services.
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#ec2)
+
 #### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
 #### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
