@@ -58,7 +58,7 @@ For more information on how to configure these resources through DevXP, please r
 
 > Amazon Elastic Compute Cloud (Amazon EC2) provides scalable computing capacity in the Amazon Web Services (AWS) Cloud. Using Amazon EC2 eliminates your need to invest in hardware up front, so you can develop and deploy applications faster. You can use Amazon EC2 to launch as many or as few virtual servers as you need, configure security and networking, and manage storage. Amazon EC2 enables you to scale up or down to handle changes in requirements or spikes in popularity, reducing your need to forecast traffic.
 
-Essentially EC2 is a virtual machine of any size and specification you may desire. It is hosted on Amazon's servers and is the foundation of your computational needs when it comes to cloud services.
+Essentially EC2 is a virtual machine of any size and specification you may desire. It is hosted on Amazon's servers and is the foundation of your computational needs when it comes to cloud services. It is Amazon's equivalent of Google's [GCE](#gce).
 
 Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#ec2)
 
@@ -66,7 +66,7 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 > Amazon Simple Storage Service (Amazon S3) is an object storage service that offers industry-leading scalability, data availability, security, and performance. Customers of all sizes and industries can use Amazon S3 to store and protect any amount of data for a range of use cases, such as data lakes, websites, mobile applications, backup and restore, archive, enterprise applications, IoT devices, and big data analytics. Amazon S3 provides management features so that you can optimize, organize, and configure access to your data to meet your specific business, organizational, and compliance requirements.
 
-S3 is a general purpose storage service that focuses on flexibility.
+S3 is a general purpose storage service that focuses on flexibility. It is Amazon's equivalent of Google's [storage buckets](#google-storage-bucket).
 
 Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#s3)
 
@@ -80,13 +80,16 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
+> Amazon S3 Glacier is a secure, durable, and extremely low-cost Amazon S3 storage class for data archiving and long-term backup.
+> With S3 Glacier, customers can store their data cost effectively for months, years, or even decades. S3 Glacier enables customers to offload the administrative burdens of operating and scaling storage to AWS, so they don't have to worry about capacity planning, hardware provisioning, data replication, hardware failure detection and recovery, or time-consuming hardware migrations.
 
+Glacier is a special case of [S3](#s3). It stores data for extended periods of time with low cost, but is meant for data that is retrieved infrequently, and when it is retrieved, it doesn't need to be done quickly.
 
 Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#glacier-vault)
 
 #### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
 
-
+> Amazon DynamoDB is a fully managed NoSQL database service that provides fast and predictable performance with seamless scalability. DynamoDB lets you offload the administrative burdens of operating and scaling a distributed database so that you don't have to worry about hardware provisioning, setup and configuration, replication, software patching, or cluster scaling. DynamoDB also offers encryption at rest, which eliminates the operational burden and complexity involved in protecting sensitive data.
 
 Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#dynamo-db)
 
@@ -95,11 +98,17 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 #### [GCE](https://cloud.google.com/compute/docs/)
 
+> Compute Engine is a computing and hosting service that lets you create and run virtual machines on Google infrastructure. Compute Engine offers scale, performance, and value that lets you easily launch large compute clusters on Google's infrastructure. There are no upfront investments, and you can run thousands of virtual CPUs on a system that offers quick, consistent performance.
+
+Essentially GCE is a virtual machine of any size and specification you may desire. It is hosted on Google's servers and is the foundation of your computational needs when it comes to cloud services. It is Google's equivalent of Amazon's [EC2](#ec2).
 
 Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#gce)
 
 #### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
 
+> Buckets are the basic containers that hold your data. Everything that you store in Cloud Storage must be contained in a bucket. You can use buckets to organize your data and control access to your data, but unlike directories and folders, you cannot nest buckets. While there is no limit to the number of buckets you can have in a project or location, there are limits to the rate you can create or delete buckets.
+
+Google storage buckets are a general purpose storage service. It is Google's equivalent of Amazon's [S3](#s3).
 
 Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#google-storage-bucket)
 
