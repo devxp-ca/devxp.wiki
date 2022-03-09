@@ -14,6 +14,8 @@ If there are tools you would like to see supported, we would be happy to hear fr
 ## [Terraform](https://github.com/devxp-ca/devxp/wiki/Terraform)
 > Terraform is an open-source infrastructure as code software tool that provides a consistent CLI workflow to manage hundreds of cloud services. Terraform codifies cloud APIs into declarative configuration files.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-- [HashiCorp](https://www.terraform.io/)
+
 ## Linting Tools
 > Linting is the process of performing static analysis on source code to flag patterns that might cause errors or other problems. As an application progresses through the various stages of development, code quality becomes critical. Testing your code to ensure that it meets functional requirements is a given, but it's also important to ensure that your code doesn't include any structural issues. Poorly structured code can impact the reliability and efficiency of your application and make your code harder to maintain.
 Linting is the key to finding and resolving functional and structural problems. By using linting tools, you can identify and correct common code mistakes without having to run your app or write test cases.
