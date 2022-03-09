@@ -44,4 +44,4 @@ Here is a list of the resources currently supported by DevXP. Please contact one
   - Google Storage Bucket
 - Azure (Coming Soon!)
 
-For more information on how to configure these resources, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Usage#resource-configuration) section inside the usage page of the wiki.
+For more information on how to configure these resources, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Usage#terraform-resource-configuration) section inside the usage page of the wiki.
