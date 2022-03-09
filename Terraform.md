@@ -35,23 +35,40 @@ Terraform uses the term _resource_ as a generic term for most cloud services. An
 
 Here is a list of the resources currently supported by DevXP. Please contact one of the authors if there are specific resources you would like to see supported in the future:
 - [AWS](#amazon-web-services)
-  - EC2
-  - S3
-  - Lambda Functions
-  - Glacier Vault
-  - Dynamo DB
+  - [EC2](#ec2)
+  - [S3](#s3)
+  - [Lambda Functions](#lambda-functions)
+  - [Glacier Vault](#glacier-vault)
+  - [Dynamo DB](#dynamo-db)
 - [GCP](#google-cloud-platform)
-  - GCE
-  - Google Storage Bucket
+  - [GCE](#gce)
+  - [Google Storage Bucket](#google-storage-bucket)
 - [Azure](#microsoft-azure) (Coming Soon!)
 
 For more information on how to configure these resources, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Usage#terraform-resource-configuration) section inside the usage page of the wiki.
 
+---
 ### [Amazon Web Services](https://aws.amazon.com/)
 
+
+#### EC2
+Example text to see the size
+#### S3
+#### Lambda Functions
+#### Glacier Vault
+
+#### Dynamo DB
+
+---
 ### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
 
+
+#### GCE
+#### Google Storage Bucket
+
+---
 ### [Microsoft Azure](https://azure.microsoft.com/en-us/)
+
 
 Support for Microsoft Azure features is on its way!
 
