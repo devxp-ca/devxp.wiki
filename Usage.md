@@ -17,6 +17,7 @@ It is always useful to start by identifying your goal. Perhaps you are like Dave
 - [x] Choose a [provider](https://github.com/devxp-ca/devxp/wiki/Terraform#providers), and create an account with them. Currently DevXP only supports three major providers as discussed in the linked Terraform page of the wiki.
 - [x] [Download Terraform](https://www.terraform.io/downloads)
 - [x] Familiarize yourself with the [core workflow](https://www.terraform.io/intro/core-workflow) commands. Run `terraform -help` to get a list of commands. The main commands are init, plan, apply, and destroy.
+- [x] Configure credentials so that Terraform knows what account to deploy the resources to (and so the cloud service provider knows who to bill!). There are multiple [ways to do this](https://blog.knoldus.com/add-aws-credentials-in-terraform/) (a good initial technique is to pass them as environment variables), so long as you are careful not to let your credentials leak into your repository or any other public files.
 - [x] Now you are ready to create a terraform configuration file using DevXP!
 ## Terraform Resource Configuration
 
