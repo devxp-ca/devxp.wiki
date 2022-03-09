@@ -6,7 +6,7 @@ This section will discuss how to use DevXP to set up your cloud services with Te
 
 ## The Goal
 
-It is always useful to start by identifying your goal. Perhaps you are like Dave and have been tasked to set up [insert Dave's requirements] on top of your already long list of responsibilities. Perhaps you are investigating what resources are available to you through each provider and what some of the configuration parameters mean. Perhaps you want to get an understanding of how to write a complete Terraform configuration file, or maybe you were just overwhelmed by all the options that were available to you and are looking for a simpler set of configuration options that you can digest. You may have a different goal in mind, but regardless, you probably want to end up with a set of cloud services configured and deployed. If you are just here to learn, feel free to keep exploring the wiki and clicking around in the [tool manager](https://devxp.ca/toolManager/) to see what this is all about.
+It is always useful to start by identifying your goal. Perhaps you are like [Dave](https://github.com/devxp-ca/devxp/wiki/An-Example-Workflow#meet-dave) and have been tasked to set up [insert Dave's requirements] on top of your already long list of responsibilities. Perhaps you are investigating what resources are available to you through each provider and what some of the configuration parameters mean. Perhaps you want to get an understanding of how to write a complete Terraform configuration file, or maybe you were just overwhelmed by all the options that were available to you and are looking for a simpler set of configuration options that you can digest. You may have a different goal in mind, but regardless, you probably want to end up with a set of cloud services configured and deployed. If you are just here to learn, feel free to keep exploring the wiki and clicking around in the [tool manager](https://devxp.ca/toolManager/) to see what this is all about.
 
 ## Prerequisites
 - [x] Determine what cloud resources you would like to configure to achieve your end goal. You can find information about supported resources in the [resources](https://github.com/devxp-ca/devxp/wiki/Terraform#resources) section of the Terraform page in this wiki.
@@ -40,6 +40,9 @@ This section describes the required configuration parameters associated with eac
 ### General Configuration
 
 #### Secure
+
+Dictates whether or not to put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc), setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
+
 #### SSH
 #### Inbound Web Traffic
 #### Outbound Web Traffic
