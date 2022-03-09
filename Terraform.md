@@ -18,7 +18,8 @@ Sure, you might be able to get an EC2 instance running with a bit of work, but u
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- [RedHat](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-providers)
 
-DevXP supports services from three of the biggest cloud service providers out there: Amazon, Google, and Microsoft. These services are delivered through their respective cloud service platforms: Amazon Web Services, Google Cloud Platform, and Microsoft Azure.
+DevXP supports services from three of the biggest cloud service providers out there: Amazon, Google, and Microsoft. These services are delivered through their respective cloud service platforms: [Amazon Web Services](#amazon-web-services), [Google Cloud Platform](#google-cloud-platform), and [Microsoft Azure](#microsoft-azure).
+
 # Resources
 
 This section aims to explain what a resource is, and give details about the resources that are configurable through DevXP.
@@ -32,16 +33,25 @@ Terraform uses the term _resource_ as a generic term for most cloud services. An
 
 ## Supported Resources
 
-Here is a list of the resources currently supported by DevXP. Please contact one of the authors if there are specific resources you would like to see in the future:
-- AWS
+Here is a list of the resources currently supported by DevXP. Please contact one of the authors if there are specific resources you would like to see supported in the future:
+- [AWS](#amazon-web-services)
   - EC2
   - S3
   - Lambda Functions
   - Glacier Vault
   - Dynamo DB
-- GCP
+- [GCP](#google-cloud-platform)
   - GCE
   - Google Storage Bucket
-- Azure (Coming Soon!)
+- [Azure](#microsoft-azure) (Coming Soon!)
 
 For more information on how to configure these resources, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Usage#terraform-resource-configuration) section inside the usage page of the wiki.
+
+### [Amazon Web Services](https://aws.amazon.com/)
+
+### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
+
+### [Microsoft Azure](https://azure.microsoft.com/en-us/)
+
+Support for Microsoft Azure features is on its way!
+
