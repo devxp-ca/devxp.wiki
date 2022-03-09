@@ -49,7 +49,7 @@ Here is a list of the resources currently supported by DevXP. Please contact one
   - [Google Storage Bucket](#google-storage-bucket)
 - [Azure](#microsoft-azure) (Coming Soon!)
 
-For more information on how to configure these resources through DevXP, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Usage#terraform-resource-configuration) section inside the usage page of the wiki.
+For more information on how to configure these resources through DevXP, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#terraform-resource-configuration) section inside the Tool Manager Configuration page of the wiki.
 
 ---
 ### [Amazon Web Services](https://aws.amazon.com/)
@@ -60,7 +60,7 @@ For more information on how to configure these resources through DevXP, please r
 
 Essentially EC2 is a virtual machine of any size and specification you may desire. It is hosted on Amazon's servers and is the foundation of your computational needs when it comes to cloud services. It is Amazon's equivalent of Google's [GCE](#gce).
 
-Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#ec2)
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#ec2)
 
 #### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
@@ -68,7 +68,7 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 S3 is a general purpose storage service that focuses on flexibility. It is Amazon's equivalent of Google's [storage buckets](#google-storage-bucket).
 
-Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#s3)
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#s3)
 
 #### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
 
@@ -76,7 +76,7 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 Essentially, you write a function, package it up the way Amazon has specified, and then you can set it up to run whenever a user makes a specified request. You are only charged for the time that your function runs.
 
-Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#lambda-functions)
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#lambda-functions)
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
@@ -85,13 +85,13 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 Glacier is a special case of [S3](#s3). It stores data for extended periods of time with low cost, but is meant for data that is retrieved infrequently, and when it is retrieved, it doesn't need to be done quickly.
 
-Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#glacier-vault)
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#glacier-vault)
 
 #### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
 
 > Amazon DynamoDB is a fully managed NoSQL database service that provides fast and predictable performance with seamless scalability. DynamoDB lets you offload the administrative burdens of operating and scaling a distributed database so that you don't have to worry about hardware provisioning, setup and configuration, replication, software patching, or cluster scaling. DynamoDB also offers encryption at rest, which eliminates the operational burden and complexity involved in protecting sensitive data.
 
-Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#dynamo-db)
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#dynamo-db)
 
 ---
 ### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
@@ -102,7 +102,7 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 Essentially GCE is a virtual machine of any size and specification you may desire. It is hosted on Google's servers and is the foundation of your computational needs when it comes to cloud services. It is Google's equivalent of Amazon's [EC2](#ec2).
 
-Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#gce)
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#gce)
 
 #### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
 
@@ -110,7 +110,7 @@ Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/w
 
 Google storage buckets are a general purpose storage service. It is Google's equivalent of Amazon's [S3](#s3).
 
-Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Usage#google-storage-bucket)
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#google-storage-bucket)
 
 ---
 ### [Microsoft Azure](https://azure.microsoft.com/en-us/)
