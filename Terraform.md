@@ -54,21 +54,21 @@ For more information on how to configure these resources through DevXP, please r
 ---
 ### [Amazon Web Services](https://aws.amazon.com/)
 
-
-#### EC2
+#### [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 Example text to see the size
-#### S3
-#### Lambda Functions
-#### Glacier Vault
+#### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
-#### Dynamo DB
+#### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
+
+#### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
+
+#### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
 
 ---
 ### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
 
-
-#### GCE
-#### Google Storage Bucket
+#### [GCE](https://cloud.google.com/compute/docs/)
+#### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
 
 ---
 ### [Microsoft Azure](https://azure.microsoft.com/en-us/)
