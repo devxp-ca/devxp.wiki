@@ -4,7 +4,9 @@
 But there's a problem: the HashiCorp Configuration Language (HCL). Go ahead, take a look at the [Terraform registry](https://registry.terraform.io/) and whatever tutorials you can find on the web and try to get a working configuration file setup for your project. Maybe you are a DevOps guru who constantly keeps up with the ever changing state of cloud services, and Terraform's configuration options make perfect sense to you, in that case, more power to you! On the off chance, however, that you are new to Terraform, or you just haven't had a decade or so to learn all there is to learn in the DevOps world, we are here for you!
 
 # Why DevXP?
-DevXP makes it easy for you to create working Terraform configuration files in under a minute. That way, you get all the benefits of Terraform mentioned above without having to struggle through the early stages of learning the tool and language. DevXP provides you with a jumping off point to springboard your development.
+DevXP makes it easy for you to create working Terraform configuration files in under a minute. That way, you get all the benefits of Terraform mentioned above without having to struggle through the early stages of learning the tool and language.
+
+Sure, you might be able to get an EC2 instance running with a bit of work, but usually companies and projects have much more complex requirements. How do you get your resources to communicate with one another? How do you make sure you are following best practices and creating a product that is secure? DevXP, that's how. DevXP provides you with a jumping off point to springboard your development.
 
 # Providers
 > Cloud service providers are companies that establish public clouds, manage private clouds, or offer on-demand cloud computing components (also known as cloud computing services) like Infrastructure-as-a-Service (IaaS), Platform-as-a-Service (PaaS), and Software-as-a-Service(SaaS). Cloud services can reduce business process costs when compared to on-premise IT.
@@ -42,3 +44,4 @@ Here is a list of the resources currently supported by DevXP. Please contact one
   - Google Storage Bucket
 - Azure (Coming Soon!)
 
+For more information on how to configure these resources, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Usage#resource-configuration) section inside the usage page of the wiki.
