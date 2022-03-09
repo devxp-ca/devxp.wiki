@@ -39,15 +39,44 @@ This section describes the required configuration parameters associated with eac
 ---
 ### General Configuration
 
+The following configuration options will expand once you have chosen a provider.
+![image](https://user-images.githubusercontent.com/43152879/157555421-8f4930b4-ea45-4908-b7e4-beef6675ea2f.png)
+
 #### Secure
 
 Dictates whether or not to put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc), setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
 
-#### SSH
-#### Inbound Web Traffic
-#### Outbound Web Traffic
-#### Network Load Balancing
+Please note that there are additional costs associated with setting up a VPC for your resources, but it is considered best practice for the security of your projects.
 
+#### SSH
+
+Opens port 22 on the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html), which closes all ports in and out of the [VPC](https://www.ibm.com/cloud/learn/vpc) by default.
+Enabling this option allows the user to set up an [SSH](https://www.ssh.com/academy/ssh/protocol) connection with the configured resources.
+
+If you do not need this functionality, it is more secure to leave it unchecked.
+
+#### Inbound Web Traffic
+
+Opens ports 443 and 80 inbound to the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
+Suppose you decide to run a web server, this option allows outside entities to make requests to it.
+
+If you do not need this functionality, it is more secure to leave it unchecked.
+
+#### Outbound Web Traffic
+
+Opens ports 443 and 80 outbound to the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
+This means your resources can access the internet.
+
+If you do not need this functionality, it is more secure to leave it unchecked.
+
+#### [Network Load Balancing](https://www.ibm.com/cloud/learn/load-balancing)
+
+Creates a [load balancer](https://www.youtube.com/watch?v=sCR3SAVdyCc) instance.
+This allows requests to go to a single service (that is, the load balancer) where they are then distributed across your compute instances.
+This can help optimize your usage and cut down on costs.
+During times of high request rates, more resources can be provisioned, and during times of low request rates, resources can be shut down.
+
+Please note that there are additional costs associated with enabling network load balancing.
 
 ---
 ### [Amazon Web Services](https://aws.amazon.com/)
