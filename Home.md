@@ -5,3 +5,5 @@ To see what tools are supported by DevXP, visit the [tool support](https://githu
 To get an idea of how to use the DevXP platform, please visit the [usage](https://github.com/devxp-ca/devxp/wiki/Usage) page.
 
 If you would like to contribute, please take a look at the [development](https://github.com/devxp-ca/devxp/wiki/Development/) page.
+
+![](https://github.com/devxp-ca/devxp/blob/main/frontend/src/assets/memories.gif)
