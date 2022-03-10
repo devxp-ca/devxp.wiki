@@ -9,6 +9,7 @@ This section will discuss how to use DevXP to set up your cloud services with Te
 It is always useful to start by identifying your goal. Perhaps you are like [Dave](https://github.com/devxp-ca/devxp/wiki/An-Example-Workflow#meet-dave) and have been tasked to set up [insert Dave's requirements] on top of your already long list of responsibilities. Perhaps you are investigating what resources are available to you through each provider and what some of the configuration parameters mean. Perhaps you want to get an understanding of how to write a complete Terraform configuration file, or maybe you were just overwhelmed by all the options that were available to you and are looking for a simpler set of configuration options that you can digest. You may have a different goal in mind, but regardless, you probably want to end up with a set of cloud services configured and deployed. If you are just here to learn, feel free to keep exploring the wiki and clicking around in the [tool manager](https://devxp.ca/toolManager/) to see what this is all about.
 
 ## Prerequisites
+
 - [x] Determine what cloud resources you would like to configure to achieve your end goal. You can find information about supported resources in the [resources](https://github.com/devxp-ca/devxp/wiki/Terraform#resources) section of the Terraform page in this wiki.
 - [x] Choose a [provider](https://github.com/devxp-ca/devxp/wiki/Terraform#providers), and create an account with them. Currently DevXP only supports three major providers as discussed in the linked Terraform page of the wiki.
 - [x] [Download Terraform](https://www.terraform.io/downloads)
@@ -40,18 +41,21 @@ This section describes the required configuration parameters associated with eac
 ### General Configuration
 
 The following configuration options will expand once you have chosen a provider.
+
 ![image](https://user-images.githubusercontent.com/43152879/157555421-8f4930b4-ea45-4908-b7e4-beef6675ea2f.png)
 
 #### Secure
 
 Dictates whether or not to put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc), setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
 
-Please note that there are additional costs associated with setting up a VPC for your resources, but it is considered best practice for the security of your projects.
+The secure option will override and force [IAM users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) to be created for some resources that need one. It will then automatically attach those IAM users to any EC2 instances so that, by default, those EC2 instances will have access to the other resources with no further authentication needed.
 
-#### SSH
+Please note that there are additional costs associated with setting up a VPC for your resources, but it is considered best practice for the security of your projects and to follow the [principle of least privilege](https://www.cloudflare.com/en-ca/learning/access-management/principle-of-least-privilege/).
+
+#### [SSH](https://www.ssh.com/academy/ssh/protocol)
 
 Opens port 22 on the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html), which closes all ports in and out of the [VPC](https://www.ibm.com/cloud/learn/vpc) by default.
-Enabling this option allows the user to set up an [SSH](https://www.ssh.com/academy/ssh/protocol) connection with the configured resources.
+Enabling this option allows the user to set up an SSH connection with the configured resources.
 
 If you do not need this functionality, it is more secure to leave it unchecked.
 
@@ -64,7 +68,7 @@ If you do not need this functionality, it is more secure to leave it unchecked.
 
 #### Outbound Web Traffic
 
-Opens ports 443 and 80 outbound to the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
+Opens ports 443 and 80 outbound from the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
 This means your resources can access the internet.
 
 If you do not need this functionality, it is more secure to leave it unchecked.
@@ -91,7 +95,7 @@ Please note that there are additional costs associated with enabling network loa
 
 #### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
 
-
+Support is on its way!
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
@@ -104,13 +108,13 @@ Please note that there are additional costs associated with enabling network loa
 
 #### [GCE](https://cloud.google.com/compute/docs/)
 
-
+Support is on its way!
 
 #### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
 
+Support is on its way!
 
 ---
 ### [Microsoft Azure](https://azure.microsoft.com/en-us/)
-
 
 Support for Microsoft Azure features is on its way!
