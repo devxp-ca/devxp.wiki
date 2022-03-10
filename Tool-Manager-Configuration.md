@@ -46,49 +46,44 @@ The following configuration options will expand once you have chosen a provider.
 
 #### Secure
 
-Dictates whether or not to put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc), setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
-
-The secure option will force [IAM users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) to be created for some resources that need one. It will then automatically attach those IAM users to any EC2 instances so that, by default, those EC2 instances will have access to the other resources with no further authentication needed.
-
-Please note that there are additional costs associated with setting up a VPC for your resources, but it is considered best practice for the security of your projects and to follow the [principle of least privilege](https://www.cloudflare.com/en-ca/learning/access-management/principle-of-least-privilege/).
+- Dictates whether or not to put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc), setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
+- The secure option will force [IAM users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) to be created for some resources that need one. It will then automatically attach those IAM users to any EC2 instances so that, by default, those EC2 instances will have access to the other resources with no further authentication needed.
+- Please note that there are additional costs associated with setting up a VPC for your resources, but it is considered best practice for the security of your projects and to follow the [principle of least privilege](https://www.cloudflare.com/en-ca/learning/access-management/principle-of-least-privilege/).
 
 #### [SSH](https://www.ssh.com/academy/ssh/protocol)
 
-Opens port 22 on the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html), which closes all ports in and out of the [VPC](https://www.ibm.com/cloud/learn/vpc) by default.
+- Opens port 22 on the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html), which closes all ports in and out of the [VPC](https://www.ibm.com/cloud/learn/vpc) by default.
 Enabling this option allows the user to set up an SSH connection with the configured resources.
-
-If you do not need this functionality, it is more secure to leave it unchecked.
+- If you do not need this functionality, it is more secure to leave it unchecked.
 
 #### Inbound Web Traffic
 
-Opens ports 443 and 80 inbound to the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
+- Opens ports 443 and 80 inbound to the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
 Suppose you decide to run a web server, this option allows outside entities to make requests to it.
-
-If you do not need this functionality, it is more secure to leave it unchecked.
+- If you do not need this functionality, it is more secure to leave it unchecked.
 
 #### Outbound Web Traffic
 
-Opens ports 443 and 80 outbound from the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
-This means your resources can access the internet.
-
-If you do not need this functionality, it is more secure to leave it unchecked.
+- Opens ports 443 and 80 outbound from the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
+- This means your resources can access the internet.
+- If you do not need this functionality, it is more secure to leave it unchecked.
 
 #### [Network Load Balancing](https://www.ibm.com/cloud/learn/load-balancing)
 
-Creates a [load balancer](https://www.youtube.com/watch?v=sCR3SAVdyCc) instance.
-This allows requests to go to a single service (that is, the load balancer) where they are then distributed across your compute instances.
-This can help optimize your usage and cut down on costs.
-During times of high request rates, more resources can be provisioned, and during times of low request rates, resources can be shut down.
-
-Please note that there are additional costs associated with enabling network load balancing.
+- Creates a [load balancer](https://www.youtube.com/watch?v=sCR3SAVdyCc) instance.
+- This allows requests to go to a single service (that is, the load balancer) where they are then distributed across your compute instances.
+- This can help optimize your usage and cut down on costs. During times of high request rates, more resources can be provisioned, and during times of low request rates, resources can be shut down.
+- Please note that there are additional costs associated with enabling network load balancing.
 
 ---
 ### [Amazon Web Services](https://aws.amazon.com/)
 
 #### [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 
-- Instance OS: 
-- Instance Hardware: 
+- Instance OS: This is the operating system your instance will run on.
+  - Allowable Values: Dropdown (Amazon Linux 2, Ubuntu Server, Windows Server, MacOS Monterey, etc.)
+- Instance Hardware: The computational power of your instance. This controls the number of CPUs and the amount of RAM your instance has access to.
+  - Allowable Values: Selectable (micro, small, medium, etc.)
 - Enable IAM Users: Creates an IAM user with permissions for the resource in question. It also creates an access key that can be downloaded and used to access the resource through tools such as a [CI/CD pipeline](https://www.ibm.com/cloud/blog/ci-cd-pipeline).
   - Allowable Values: Checked (True) or Unchecked (False)
 - Instance Name: This will be used to identify the resource in the future.
