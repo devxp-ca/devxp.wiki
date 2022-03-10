@@ -89,15 +89,21 @@ Please note that there are additional costs associated with enabling network loa
 
 - Instance OS: 
 - Instance Hardware: 
-- Enable IAM Users: 
-- Instance Name:
-- Number of Instances: 
+- Enable IAM Users: Creates an IAM user with permissions for the resource in question. It also creates an access key that can be downloaded and used to access the resource through tools such as a [CI/CD pipeline](https://www.ibm.com/cloud/blog/ci-cd-pipeline).
+  - Allowable Values: Checked (True) or Unchecked (False)
+- Instance Name: This will be used to identify the resource in the future.
+  - Allowable Values: Alphanumeric text (letters and numbers) and hyphens. No other special characters or spaces are allowed.
+- Number of Instances: The number of resources with these settings. Note that the instance name for each instance will be the same with the addition of a unique suffix (e.g. If the instance name was "Bob", and the number of instances was 2, they would be named "Bob-a" and Bob-b").
+  - Allowable Values: Positive integers.
 
 #### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
-- Enable IAM Users: 
-- Instance Name:
-- Number of Instances: 
+- Enable IAM Users: Creates an IAM user with permissions for the resource in question. It also creates an access key that can be downloaded and used to access the resource through tools such as a [CI/CD pipeline](https://www.ibm.com/cloud/blog/ci-cd-pipeline).
+  - Allowable Values: Checked (True) or Unchecked (False)
+- Instance Name: This will be used to identify the resource in the future.
+  - Allowable Values: Alphanumeric text (letters and numbers) and hyphens. No other special characters or spaces are allowed.
+- Number of Instances: The number of resources with these settings. Note that the instance name for each instance will be the same with the addition of a unique suffix (e.g. If the instance name was "Bob", and the number of instances was 2, they would be named "Bob-a" and Bob-b").
+  - Allowable Values: Positive integers.
 
 #### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
 
@@ -105,18 +111,24 @@ Support is on its way!
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
-- Enable IAM Users: 
-- Instance Name:
-- Number of Instances: 
+- Enable IAM Users: Creates an IAM user with permissions for the resource in question. It also creates an access key that can be downloaded and used to access the resource through tools such as a [CI/CD pipeline](https://www.ibm.com/cloud/blog/ci-cd-pipeline).
+  - Allowable Values: Checked (True) or Unchecked (False)
+- Instance Name: This will be used to identify the resource in the future.
+  - Allowable Values: Alphanumeric text (letters and numbers) and hyphens. No other special characters or spaces are allowed.
+- Number of Instances: The number of resources with these settings. Note that the instance name for each instance will be the same with the addition of a unique suffix (e.g. If the instance name was "Bob", and the number of instances was 2, they would be named "Bob-a" and Bob-b").
+  - Allowable Values: Positive integers.
 
 #### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
 
 - Attribute Name:
 - Type:
 - isHash:
-- Enable IAM Users: 
-- Instance Name:
-- Number of Instances: 
+- Enable IAM Users: Creates an IAM user with permissions for the resource in question. It also creates an access key that can be downloaded and used to access the resource through tools such as a [CI/CD pipeline](https://www.ibm.com/cloud/blog/ci-cd-pipeline).
+  - Allowable Values: Checked (True) or Unchecked (False)
+- Instance Name: This will be used to identify the resource in the future.
+  - Allowable Values: Alphanumeric text (letters and numbers) and hyphens. No other special characters or spaces are allowed.
+- Number of Instances: The number of resources with these settings. Note that the instance name for each instance will be the same with the addition of a unique suffix (e.g. If the instance name was "Bob", and the number of instances was 2, they would be named "Bob-a" and Bob-b").
+  - Allowable Values: Positive integers.
 
 ---
 ### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
