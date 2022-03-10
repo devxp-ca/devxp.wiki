@@ -115,9 +115,12 @@ Support is on its way!
 
 #### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
 
-- Attribute Name:
-- Type:
-- isHash:
+- Attribute Name: This is the name of an attribute within the database.
+  - Allowable Values: Alphanumeric text (letters and numbers). No special characters or spaces are allowed.
+- Type: This determines the datatype of the attribute.
+  - Allowable Values: Dropdown (String, Number, Binary)
+- isHash: Determines whether the attributes acts as a hash key for the database.
+  - Allowable Values: Checked (True) or Unchecked (False)
 - Enable IAM Users: Creates an IAM user with permissions for the resource in question. It also creates an access key that can be downloaded and used to access the resource through tools such as a [CI/CD pipeline](https://www.ibm.com/cloud/blog/ci-cd-pipeline).
   - Allowable Values: Checked (True) or Unchecked (False)
 - Instance Name: This will be used to identify the resource in the future.
