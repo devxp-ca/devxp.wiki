@@ -48,7 +48,7 @@ The following configuration options will expand once you have chosen a provider.
 
 Dictates whether or not to put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc), setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
 
-The secure option will override and force [IAM users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) to be created for some resources that need one. It will then automatically attach those IAM users to any EC2 instances so that, by default, those EC2 instances will have access to the other resources with no further authentication needed.
+The secure option will force [IAM users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) to be created for some resources that need one. It will then automatically attach those IAM users to any EC2 instances so that, by default, those EC2 instances will have access to the other resources with no further authentication needed.
 
 Please note that there are additional costs associated with setting up a VPC for your resources, but it is considered best practice for the security of your projects and to follow the [principle of least privilege](https://www.cloudflare.com/en-ca/learning/access-management/principle-of-least-privilege/).
 
@@ -87,11 +87,17 @@ Please note that there are additional costs associated with enabling network loa
 
 #### [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 
-
+- Instance OS: 
+- Instance Hardware: 
+- Enable IAM Users: 
+- Instance Name:
+- Number of Instances: 
 
 #### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
-
+- Enable IAM Users: 
+- Instance Name:
+- Number of Instances: 
 
 #### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
 
@@ -99,9 +105,18 @@ Support is on its way!
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
+- Enable IAM Users: 
+- Instance Name:
+- Number of Instances: 
 
 #### [Dynamo DB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
 
+- Attribute Name:
+- Type:
+- isHash:
+- Enable IAM Users: 
+- Instance Name:
+- Number of Instances: 
 
 ---
 ### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
