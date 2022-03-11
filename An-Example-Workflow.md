@@ -3,7 +3,7 @@ Curious about using the DevXP Platform? This page should give you a good idea of
 # Meet Dave
 I would like you to meet Dave. Dave has been tasked with building his team's Terraform configuration so they can migrate their Cloud Infrastructure workflow.
 
-<details>
+<details open="">
 <summary>First, Dave will sign in to DevXP via GitHub OAuth to authenticate the app to communicate with his repositories.</summary>
 
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/19274822/157558838-f43aff1c-1db7-4ac8-b08c-62b412211fad.png"> 
