@@ -1,7 +1,7 @@
 Curious about using the DevXP Platform? This page should give you a good idea of how to get started. For more detailed information on how to configure settings in DevXP's tool manager, please visit the [Tool Manager Configuration](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration) page of the wiki.
 
 # Meet Dave
-I would like you to meet Dave. Dave has been task with building his team's Terraform configuration so they can migrate their Cloud Infrastructure workflow.  This will allow DevXP to see his repositories and allow it to commit a Terraform configuration file.
+I would like you to meet Dave. Dave has been tasked with building his team's Terraform configuration so they can migrate their Cloud Infrastructure workflow.
 
 <details>
 <summary>First, Dave will sign in to DevXP via GitHub OAuth to authenticate the app to communicate with his repositories.</summary>
