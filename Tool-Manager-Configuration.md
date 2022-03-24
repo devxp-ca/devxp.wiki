@@ -35,6 +35,8 @@ This section describes the required configuration parameters associated with eac
 - [GCP](#google-cloud-platform)
   - [GCE](#gce)
   - [Google Storage Bucket](#google-storage-bucket)
+  - [Google Functions](#google-functions)
+
 - [Azure](#microsoft-azure) (Coming Soon!)
 
 ---
@@ -136,6 +138,10 @@ Support is on its way!
 Support is on its way!
 
 #### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
+
+Support is on its way!
+
+#### [Google Functions](https://cloud.google.com/functions)
 
 Support is on its way!
 
