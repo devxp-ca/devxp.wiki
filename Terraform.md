@@ -112,6 +112,15 @@ Google storage buckets are a general purpose storage service. It is Google's equ
 
 Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#google-storage-bucket)
 
+#### [Google Functions](https://cloud.google.com/functions)
+
+> Google Functions is a compute service that lets you run code without provisioning or managing servers. Functions run your code on a high-availability compute infrastructure and performs all of the administration of the compute resources, including server and operating system maintenance, capacity provisioning and automatic scaling, code monitoring and logging. With Functions, you can run code for virtually any type of application or backend service. All you need to do is supply your code in one of the languages that Functions supports.
+
+Essentially, you write a function, package it up the way Google has specified, and then you can set it up to run whenever a user makes a specified request. You are only charged for the time that your function runs.
+
+Learn how to configure it using DevXP [here](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#google-functions)
+
+
 ---
 ### [Microsoft Azure](https://azure.microsoft.com/en-us/)
 
