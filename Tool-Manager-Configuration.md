@@ -36,6 +36,7 @@ This section describes the required configuration parameters associated with eac
   - [GCE](#gce)
   - [Google Storage Bucket](#google-storage-bucket)
   - [Google Functions](#google-functions)
+  - [Google Cloud Run](#google-cloud-run)
 
 - [Azure](#microsoft-azure) (Coming Soon!)
 
@@ -142,6 +143,10 @@ Support is on its way!
 Support is on its way!
 
 #### [Google Functions](https://cloud.google.com/functions)
+
+Support is on its way!
+
+#### [Google Cloud Run](https://cloud.google.com/run)
 
 Support is on its way!
 
