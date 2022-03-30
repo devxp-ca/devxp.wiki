@@ -90,7 +90,11 @@ Enabling this option allows the user to set up an SSH connection with the config
 
 ##### [Resource] ID
 - This will be used to identify the resource in the future.
+- By default, an ID is generated following this template: ResourceName-[random allowable characters]
+- If the checkbox is ticked, you may enter a more recognizable ID.
+- NOTE: Storage resources must be globally unique ([S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html), [Glacier](https://docs.aws.amazon.com/amazonglacier/latest/dev/creating-vaults.html), [GCP](https://cloud.google.com/storage/docs/naming-buckets), [Blobs & Containers](https://docs.microsoft.com/en-us/rest/api/storageservices/Naming-and-Referencing-Containers--Blobs--and-Metadata)), so it is recommended that you leave the randomly generated ID, or make your ID sufficiently unique.
   - Allowable Values: Letters and hyphens. No other special characters, numbers, or spaces are allowed.
+- SPECIAL NOTE: As of right now, no special validation is done for storage resources, so it is the user's responsibility to make sure that the resource ID meets the criteria given by the respective provider (see the links in the point above).
 
 ##### Number of [Resource]
 - The number of resources with these settings. Note that the instance name for each instance will be the same with the addition of a unique suffix.
@@ -109,10 +113,12 @@ Enabling this option allows the user to set up an SSH connection with the config
 
 #### [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 - [Common Resource Settings](#common-resource-settings)
-- Instance OS: This is the operating system your instance will run on.
+- OS: This is the operating system your instance will run on.
   - Allowable Values: Dropdown (Amazon Linux 2, Ubuntu Server, Windows Server, MacOS Monterey, etc.)
-- Instance Hardware: The computational power of your instance. This controls the number of CPUs and the amount of RAM your instance has access to.
-  - Allowable Values: Selectable (micro, small, medium, etc.)
+- Hardware: The computational power of your instance. This controls the number of CPUs and the amount of RAM your instance has access to.
+  - Allowable Values: Dropdown (micro, small, medium, etc.)
+- To learn more about the hardware, visit [this page](https://www.amazonaws.cn/en/ec2/instance-types/). DevXP currently supports subsets of the t2 (general purpose), c3 (compute optimized), d2 (storage optimized), and r3 (memory optimized) hardware types.
+- Note: When MacOS is the chosen OS, there is only the Mac Hardware option. See details about it [here](https://aws.amazon.com/ec2/instance-types/mac/), and be aware that there is a special pricing plan that charges a minimum of 24 hours usage.
 
 
 #### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
