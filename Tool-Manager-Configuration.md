@@ -6,7 +6,12 @@ This section will discuss how to use DevXP to set up your cloud services with Te
 
 ## The Goal
 
-It is always useful to start by identifying your goal. Perhaps you are like [Dave](https://github.com/devxp-ca/devxp/wiki/An-Example-Workflow#meet-dave) and have been tasked to set up [insert Dave's requirements] on top of your already long list of responsibilities. Perhaps you are investigating what resources are available to you through each provider and what some of the configuration parameters mean. Perhaps you want to get an understanding of how to write a complete Terraform configuration file, or maybe you were just overwhelmed by all the options that were available to you and are looking for a simpler set of configuration options that you can digest. You may have a different goal in mind, but regardless, you probably want to end up with a set of cloud services configured and deployed. If you are just here to learn, feel free to keep exploring the wiki and clicking around in the [tool manager](https://devxp.ca/toolManager/) to see what this is all about.
+It is always useful to start by identifying your goal. Perhaps you are like [Dave](https://github.com/devxp-ca/devxp/wiki/An-Example-Workflow#meet-dave) and have been tasked to set up [insert Dave's requirements] on top of your already long list of responsibilities. Perhaps you:
+- are investigating what resources are available to you through each provider and what some of the configuration parameters mean.
+- want to get an understanding of how to write a complete Terraform configuration file.
+- were overwhelmed by all the options that were available to you and are looking for a simpler set of configuration options that you can digest.
+
+You may have a different goal in mind, but regardless, you probably want to end up with a set of cloud services configured and deployed. If you are just here to learn, feel free to keep exploring the wiki and clicking around in the [tool manager](https://devxp.ca/toolManager/) to see what this is all about.
 
 ## Prerequisites
 
@@ -43,13 +48,17 @@ This section describes the required configuration parameters associated with eac
 ---
 ### General Configuration
 
-The following configuration options will expand once you have chosen a provider.
+Begin by [selecting a provider](https://github.com/devxp-ca/devxp/wiki/Terraform#providers).
+Presently only Amazon (AWS) and Google (GCP) are supported.
 
-![image](https://user-images.githubusercontent.com/43152879/157555421-8f4930b4-ea45-4908-b7e4-beef6675ea2f.png)
+The following settings apply to all resources, but are currently only available when Amazon is the selected provider.
 
 #### Secure
 
-- Dictates whether or not to put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc), setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
+- Dictates whether or not to:
+  - put all the configured resources into their own [VPC](https://www.ibm.com/cloud/learn/vpc),
+  - setup a [subnet](https://www.cloudflare.com/en-ca/learning/network-layer/what-is-a-subnet/), and
+  - give them [IAM permissions](https://www.cyberark.com/what-is/cloud-iam-permissions/) to access each other.
 - The secure option will force [IAM users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) to be created for some resources that need one. It will then automatically attach those IAM users to any EC2 instances so that, by default, those EC2 instances will have access to the other resources with no further authentication needed.
 - Please note that there are additional costs associated with setting up a VPC for your resources, but it is considered best practice for the security of your projects and to follow the [principle of least privilege](https://www.cloudflare.com/en-ca/learning/access-management/principle-of-least-privilege/).
 
@@ -62,7 +71,7 @@ Enabling this option allows the user to set up an SSH connection with the config
 #### Inbound Web Traffic
 
 - Opens ports 443 and 80 inbound to the [VPC](https://www.ibm.com/cloud/learn/vpc) via the [network gateway](https://www.cisco.com/c/en/us/products/routers/what-is-a-network-gateway.html).
-Suppose you decide to run a web server, this option allows outside entities to make requests to it.
+- Suppose you decide to run a web server, this option allows outside entities to make requests to it.
 - If you do not need this functionality, it is more secure to leave it unchecked.
 
 #### Outbound Web Traffic
@@ -76,7 +85,7 @@ Suppose you decide to run a web server, this option allows outside entities to m
 - Creates a [load balancer](https://www.youtube.com/watch?v=sCR3SAVdyCc) instance.
 - This allows requests to go to a single service (that is, the load balancer) where they are then distributed across your compute instances.
 - This can help optimize your usage and cut down on costs. During times of high request rates, more resources can be provisioned, and during times of low request rates, resources can be shut down.
-- Please note that there are additional costs associated with enabling network load balancing.
+- Please note that there are additional costs associated with enabling network load balancing, and it may not be necessary unless your system receives a high rate of requests.
 
 ---
 ### [Amazon Web Services](https://aws.amazon.com/)
