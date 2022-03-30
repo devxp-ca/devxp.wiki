@@ -117,8 +117,8 @@ Enabling this option allows the user to set up an SSH connection with the config
   - Allowable Values: Dropdown (Amazon Linux 2, Ubuntu Server, Windows Server, MacOS Monterey, etc.)
 - Hardware: The computational power of your instance. This controls the number of CPUs and the amount of RAM your instance has access to.
   - Allowable Values: Dropdown (micro, small, medium, etc.)
-- To learn more about the hardware, visit [this page](https://www.amazonaws.cn/en/ec2/instance-types/). DevXP currently supports subsets of the t2 (general purpose), c3 (compute optimized), d2 (storage optimized), and r3 (memory optimized) hardware types.
-- Note: When MacOS is the chosen OS, there is only the Mac Hardware option. See details about it [here](https://aws.amazon.com/ec2/instance-types/mac/), and be aware that there is a special pricing plan that charges a minimum of 24 hours usage.
+  - To learn more about the hardware, visit [this page](https://www.amazonaws.cn/en/ec2/instance-types/). DevXP currently supports subsets of the t2 (general purpose), c3 (compute optimized), d2 (storage optimized), and r3 (memory optimized) hardware types.
+  - Note: When MacOS is the chosen OS, there is only the Mac Hardware option. See details about it [here](https://aws.amazon.com/ec2/instance-types/mac/), and be aware that there is a special pricing plan that charges a minimum of 24 hours usage.
 
 
 #### [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
