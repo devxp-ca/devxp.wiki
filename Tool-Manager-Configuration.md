@@ -141,7 +141,7 @@ Enabling this option allows the user to set up an SSH connection with the config
 - Filename: A relative path (beginning in the root of your repository) to the source file containing the function. Note that you must include the file extension (e.g. "./src/file.js" or "src/file.js" without quotation marks).
   - Allowable Values: Text representing a filepath.
 - ​Exported Handler: The name of the exported function within the file given by Filename (e.g. main).
- - Allowable Values: Valid function name according to the programming language used.
+  - Allowable Values: Valid function name according to the programming language used.
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
@@ -151,11 +151,9 @@ Enabling this option allows the user to set up an SSH connection with the config
 
 - [Common Resource Settings](#common-resource-settings)
 - Attribute Name: This is the name of an attribute within the database.
-  - Allowable Values: Alphanumeric text (letters and numbers). No special characters or spaces are allowed.
+  - Allowable Values: Text (lowercase or uppercase letters). No special characters, numbers, or spaces are allowed.
 - Type: This determines the datatype of the attribute.
   - Allowable Values: Dropdown (String, Number, Binary)
-- isHash: Determines whether the attributes acts as a hash key for the database.
-  - Allowable Values: Checked (True) or Unchecked (False)
 
 ---
 ### [Google Cloud Platform](https://console.cloud.google.com/getting-started)
@@ -172,7 +170,6 @@ Enabling this option allows the user to set up an SSH connection with the config
 #### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
 
 - [Common Resource Settings](#common-resource-settings)
-- Support is on its way!
 
 #### [Google Functions](https://cloud.google.com/functions)
 
@@ -182,7 +179,11 @@ Enabling this option allows the user to set up an SSH connection with the config
 #### [Google Cloud Run](https://cloud.google.com/run)
 
 - [Common Resource Settings](#common-resource-settings)
-- Support is on its way!
+- Docker image: The URL for your container image.
+  - Learn more about Docker [here](https://www.ibm.com/cloud/learn/docker).
+- Variable Name: A variable name that should be set at runtime, such as a secret. Your Docker container is likely to require certain variables with sensitive information that should not be in your repository. This setting allows you to indicate to Terraform which variables you are going to set yourself.
+  - You can [create a terraform.tfvars file](https://www.terraform.io/language/values/variables#variable-definitions-tfvars-files) or manually enter the variable value when prompted while running Terraform apply.
+  - Allowable Values: Uppercase and lowercase letters as well as underscores.
 
 ---
 ### [Microsoft Azure](https://azure.microsoft.com/en-us/)
