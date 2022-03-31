@@ -174,7 +174,16 @@ Enabling this option allows the user to set up an SSH connection with the config
 #### [Google Functions](https://cloud.google.com/functions)
 
 - [Common Resource Settings](#common-resource-settings)
-- Support is on its way!
+- [Runtime](https://cloud.google.com/functions/docs/concepts/exec): This sets up an environment for the programming language your function is written in.
+  - Allowable Values: Dropdown (NodeJS 16, Java 17, Python 3.9, etc.)
+- HTTP: Whether this function is triggered by HTTP requests.
+  - Allowable Values: Checked (True) or Unchecked (False)
+- Source Directory: A relative path (beginning in the root of your repository) to the source directory containing the file with the function.
+  - Allowable Values: Text representing a directory path.
+- ​Exported Entry Point: The name of the exported function within the source file (e.g. main).
+  - Allowable Values: Valid function name according to the programming language used.
+- Memory: Maxmimum memory given to the function in Megabits (Mbs).
+  - Allowable Values: Positive integers.
 
 #### [Google Cloud Run](https://cloud.google.com/run)
 
