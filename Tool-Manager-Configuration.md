@@ -128,7 +128,20 @@ Enabling this option allows the user to set up an SSH connection with the config
 #### [Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
 
 - [Common Resource Settings](#common-resource-settings)
-- Support is on its way!
+- [Runtime](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-concepts.html#gettingstarted-concepts-runtime): This sets up an environment for the programming language your function is written in. For more information, visit [this page](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html)
+  - Allowable Values: Dropdown (NodeJS 14, Java 8, Python 3.9, etc.)
+- Keep Warm: In order to maintain a responsive function, you may wish to periodically call the function to keep it active. This is called keeping it warm.
+  - Lambda functions have a [3-stage lifecycle](https://docs.aws.amazon.com/lambda/latest/dg/runtimes-context.html#runtimes-lifecycle-ib) including:
+    - Init: The first time your function receives a request, your function's runtime environment is provisioned.
+    - Invoke: After being initiated, your function is ready to respond to incoming requests.
+    - Shutdown: After a certain length of inactivity, your function is shutdown.
+  - Enabling the Keep Warm setting sets up a [CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) timer through Terraform. It will result in your function being called every minute.
+  - This presents a trade off: Sending empty requests with the use of a timer vs. potentially suffering from long response times when a function has been shutdown.
+  - Allowable Values: Checked (True) or Unchecked (False)
+- Filename: A relative path (beginning in the root of your repository) to the source file containing the function. Note that you must include the file extension (e.g. "./src/file.js" or "src/file.js" without quotation marks).
+  - Allowable Values: Text representing a filepath.
+- ​Exported Handler: The name of the exported function within the file given by Filename (e.g. main).
+ - Allowable Values: Valid function name according to the programming language used.
 
 #### [Glacier Vault](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)
 
