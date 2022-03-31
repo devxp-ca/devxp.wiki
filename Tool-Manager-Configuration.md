@@ -182,7 +182,7 @@ Enabling this option allows the user to set up an SSH connection with the config
   - Allowable Values: Text representing a directory path.
 - ​Exported Entry Point: The name of the exported function within the source file (e.g. main).
   - Allowable Values: Valid function name according to the programming language used.
-- Memory: Maxmimum memory given to the function in Megabits (Mbs).
+- Memory: Maximum memory (RAM) given to the function in MegaBytes (MB).
   - Allowable Values: Positive integers.
 
 #### [Google Cloud Run](https://cloud.google.com/run)
