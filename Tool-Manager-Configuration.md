@@ -150,7 +150,11 @@ Enabling this option allows the user to set up an SSH connection with the config
 #### [GCE](https://cloud.google.com/compute/docs/)
 
 - [Common Resource Settings](#common-resource-settings)
-- Support is on its way!
+- OS: This is the operating system your instance will run on.
+  - Allowable Values: Dropdown (Ubuntu 20.04, CentOS 8, Fedora 35, Windows Server, etc.)
+- Hardware: The computational power of your instance. This controls the number of virtual CPUs and the amount of memory (RAM) your instance has access to.
+  - Allowable Values: Dropdown (micro, standard, large, etc.)
+  - To learn more about the hardware, visit [this page](https://cloud.google.com/compute/all-pricing). DevXP currently supports f1-micro (micro), n1-standard-1 (standard), e2-standard-2 (large), and e2-standard-8 (extra large).
 
 #### [Google Storage Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets)
 
