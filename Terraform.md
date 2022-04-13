@@ -47,6 +47,8 @@ Here is a list of the resources currently supported by DevXP. Please contact one
 - [GCP](#google-cloud-platform)
   - [GCE](#gce)
   - [Google Storage Bucket](#google-storage-bucket)
+  - [Google Functions](#google-functions)
+  - [Google Cloud Run](#google-cloud-run)
 - [Azure](#microsoft-azure) (Coming Soon!)
 
 For more information on how to configure these resources through DevXP, please refer to the [resource configuration](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#terraform-resource-configuration) section inside the Tool Manager Configuration page of the wiki.
