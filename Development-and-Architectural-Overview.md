@@ -10,7 +10,7 @@
 
 *In `backend/` create a `.env` file, and add all the appropriate variables (reach out to the development team to get access to these values).*
 
-## Developing
+# Development
 
 ### Project Structure
 
@@ -20,7 +20,7 @@ In our project we have two subfolders, `frontend/` and `backend/`. You can treat
 
 In both, any time internal project dependencies change (i.e. we decide to use new packages or libraries) you need to run `npm install` (within the individual folders `frontend/` and `backend/`). This will tell node to check that all the JS libraries and packages are downloaded, and if they aren't, it will download them to the `node_modules/` folders. Node will completely manage this for you, but it is worth noting that whenever you `git pull` new changes, if those changes involved including a new library, you will need to re-run `npm install` (within the individual folders `frontend/` and `backend/`).
 
-### Development
+## Running the App Locally
 
 In both folders `backend/` and `frontend/` a script is setup to launch a live updating development server for testing. This script can be run with `npm run dev` (From within one of the subfolders). In the `backend/` subproject, this command will launch a copy of the backend code (a webserver) and will live refresh whenever changes are made to the backend code. In the `frontend/` subproject, this command will compile the react code into a webpage, and serve that webpage on a local server, made viewable in a local browser. It will live refresh whenever changes are made to the frontend code.  
 
@@ -34,7 +34,7 @@ Variables which must be set:
  - GITHUB_CLIENT_ID
  - GITHUB_CLIENT_SECRET
 
-## Dependencies
+### Dependencies
 
 You'll need nodeJS installed on your computer. This is the runtime environment which allows us to run Javascript outside of the browser. It also comes with the npm package manager which we'll use for dependencies as well as development commands.  
 
@@ -63,3 +63,5 @@ Linux:
 #Most likely something like:
 sudo apt install nodejs
 ```
+
+# Architectural Overview
