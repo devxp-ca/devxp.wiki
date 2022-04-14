@@ -65,3 +65,13 @@ sudo apt install nodejs
 ```
 
 # Architectural Overview
+
+*Frontend: (Typescript + React)*
+
+*Backend: (NodeJS + Express) with API layer in the middle.*
+
+### Main APIs
+
+*DevXP makes use of the GitHub API for retrieving a user's list of repositories and creating/committing to a new branch on their chosen repository.*
+
+*Internally, DevXP has a basic API for sending configuration details from the frontend to the backend and vice versa.*
