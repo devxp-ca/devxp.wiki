@@ -8,6 +8,6 @@ For more detailed explanations of configuration options found in the Tool Manage
 
 To learn more about Terraform, visit the [Terraform](https://github.com/devxp-ca/devxp/wiki/Terraform) page.
 
-If you would like to contribute, please take a look at the [development](https://github.com/devxp-ca/devxp/wiki/Development/) page.
+If you would like to contribute, please take a look at the [development](https://github.com/devxp-ca/devxp/wiki/Development-and-Architectural-Overview) page.
 
 ![](https://github.com/devxp-ca/devxp/blob/main/frontend/src/assets/memories.gif)
