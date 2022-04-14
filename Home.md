@@ -10,4 +10,6 @@ To learn more about Terraform, visit the [Terraform](https://github.com/devxp-ca
 
 If you would like to contribute, please take a look at the [development](https://github.com/devxp-ca/devxp/wiki/Development-and-Architectural-Overview) page.
 
+If you are interested in our visual design process check out our [branding brainstorming page](https://www.figma.com/file/NzxePe3ust4bLwp16BpalY/Logo?node-id=0%3A1) and our [figma design document](https://www.figma.com/file/WUylmAldBpOkbjQmOgFrk2/Sabrina-Korsch's-team-library?node-id=542%3A968).
+
 ![](https://github.com/devxp-ca/devxp/blob/main/frontend/src/assets/memories.gif)
