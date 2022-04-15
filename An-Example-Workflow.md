@@ -98,6 +98,8 @@ After saving the changes, Dave sees 4 resource cards! Pretty cool eh?
 <img width="958" alt="livePreviewArrow" src="https://user-images.githubusercontent.com/43152879/163651617-eaccd18c-011d-43f0-bfb7-55aeddf127ba.png">
 
 <br/>
+
+
 Naturally, he clicks it...
 
 <br/>
@@ -112,7 +114,22 @@ Woah, a live preview of the Terraform configuration file! This is what will be c
 
 <details>
 <summary>Though he doesn't have all his resources configured, Dave just wants to make sure DevXP can create something that will work for him, so he decides it's time to create a pull request with his configuration details.</summary>
+<br/>
 
+<img width="956" alt="createPR" src="https://user-images.githubusercontent.com/43152879/163652124-b250751f-a9d0-4747-8126-29c22689cd20.png">
+
+<br/>
+
+Dave clicks the button and waits for the changes to be pushed to his repository...
+
+<br/>
+
+![image](https://user-images.githubusercontent.com/43152879/163652242-9efb61c2-fd08-4aa0-9699-2ae00fa90e2f.png)
+<br/>
+
+HURRAY! Dave did it, we knew he could. And look at that, DevXP even gives him his next couple steps to get those servers up and running.
+
+Dave wishes everything could be this easy. 😄 🥳 🚀 😎 
 </details>
 
 Now you are probably tired of hearing about all the fun Dave is having with DevXP, so why don't you leave this page and start using it yourself! Find the tool [here](https://devxp.ca/). Have fun!
