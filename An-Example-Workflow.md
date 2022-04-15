@@ -13,6 +13,8 @@ Dave's requirements are:
 * One DynamoDB Database with a userID key
 * All resources inside a VPC and able to communicate with one another
 
+All of this can be accomplished in minutes using DevXP, but first, Dave just wants to get something working before committing to using DevXP for the rest of his requirements...
+
 If you want to follow along with Dave, there are a few [prerequisites](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#prerequisites) you will need to take care of first.
 
 <details open="">
@@ -32,56 +34,85 @@ DevXP only uses these privileges to display your repos, and create a **temporary
 Right now, DevXP only supports Terraform, but we plan to add more tools (reach out to us if you have a suggestion).
 
 Thankfully, that is what Dave is here for, so he clicks on the Terraform tool card.
+</details>
+
+
+<details>
+<summary>Dave can then create and configure different options he needs for his infrastructure.</summary>
+<br/>
+  1. He begins by selecting a repository to configure.
+
+  2. He then chooses his provider, in this case AWS (Amazon).
+
+  3. Finally, he can select the big plus button to add a new resource.
+<br/>
+<img width="956" alt="terraformManager" src="https://user-images.githubusercontent.com/43152879/163649498-d574f737-931a-49bc-b9aa-a640f9db082b.png">
+</details>
+
+<details>
+<summary>Dave is then presented with a list of AWS resources and some information about them.</summary>
+<br/>
+So he clicks on the "Virtual Machine" option, which he sees will create an EC2 instance.
+
 <br/>
 
+![ResourceList](https://user-images.githubusercontent.com/43152879/163649848-53009891-5ebb-4ea7-9e7a-ed5056170609.png)
+<br/>
+
+Dave is given the choice to customize his resource or create a quick start version with default values. Dave decides to test out the quick start button, because Dave is just that kind of guy.
+<br/>
+
+![quickstart](https://user-images.githubusercontent.com/43152879/163650745-0991fc06-d167-463c-86f3-e022f641d62d.png)
+
 </details>
 
 
 <details>
-<summary>Dave can then create and configure different options he needs for his application. </summary>
-He decides to start with their current AWS configuration and to move from there: (Note: instance names must only contain lower-case letters.)
-<img width="403" alt="image" src="https://user-images.githubusercontent.com/19274822/157562369-635cdb44-060d-476d-8207-0d8ed02bfe62.png">
+<summary>After successfully creating a resource, Dave sees a new resource card appear in the Terraform Manager page.</summary>
+<br/>
+
+<img width="960" alt="newResourceCard" src="https://user-images.githubusercontent.com/43152879/163651181-c317a5b8-70cb-406a-95c8-907fbe7b7e8b.png">
+
+<br/>
+
+Dave decides he would actually like to configure the VM a bit more rather than using the default values, so he clicks on the resource card and is presented with a configuration menu where he can make the necessary modifications. In particular, he would like to have 4 EC2 instances, so he adjusts the number of instances accordingly.
+<br/>
+
+![configurationMenu](https://user-images.githubusercontent.com/43152879/163651409-c2eca798-2655-4552-90af-46176125310c.png)
+
+<br/>
+
+After saving the changes, Dave sees 4 resource cards! Pretty cool eh?
+
+<br/>
+
+![multipleInstances](https://user-images.githubusercontent.com/43152879/163651522-c56a2867-50a2-4465-8f8a-030fbd78767c.png)
+
+</details>
 
 
+<details>
+<summary>Dave is a curious guy, and he notices a small arrow on the right side of the page.</summary>
+<br/>
 
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/19274822/157562265-0709b7ae-e15d-4f75-8a4c-65554f312800.png">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/19274822/157562506-024b7554-2ef0-4d26-a7bf-3143fe65e1f7.png">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/19274822/157562556-085331c6-0ad5-4a72-8825-8def0cef2353.png">
+<img width="958" alt="livePreviewArrow" src="https://user-images.githubusercontent.com/43152879/163651617-eaccd18c-011d-43f0-bfb7-55aeddf127ba.png">
 
+<br/>
+Naturally, he clicks it...
+
+<br/>
+
+![livePreview](https://user-images.githubusercontent.com/43152879/163651722-5d30096f-d724-4dd7-a54d-58b2d0b9a96d.png)
+
+<br/>
+
+Woah, a live preview of the Terraform configuration file! This is what will be committed to a temporary branch on Dave's repository.
 
 </details>
 
 <details>
-<summary>The resulting configurations populate the screen and can be tweaked or removed individually.</summary>
-<img width="1309" alt="image" src="https://user-images.githubusercontent.com/19274822/157562617-42ad64f7-0fcf-447a-9ab0-5045444e38cb.png">
+<summary>Though he doesn't have all his resources configured, Dave just wants to make sure DevXP can create something that will work for him, so he decides it's time to create a pull request with his configuration details.</summary>
+
 </details>
 
-<details>
-<summary>Finally, Dave is happy with the configuration and commits the Terraform configuration file to his repository.</summary>
-* Ensure any open instance configurations are either added or deleted.
-
-<img width="1235" alt="image" src="https://user-images.githubusercontent.com/19274822/157562672-023e7881-7e18-4d98-a5a6-7fbe6fa33d20.png">
-<img width="494" alt="image" src="https://user-images.githubusercontent.com/19274822/157562856-c242443b-909c-43c9-8c0e-6c6ea0dc902c.png">
-<img width="409" alt="image" src="https://user-images.githubusercontent.com/19274822/157562890-49456a07-d9fd-4a6b-b632-057cf680cd79.png">
-</details>
-
-## Pull Request
-Upon submitting the Terraform configuration to his GitHub Repository, Dave can navigate to this repository to finalize the Pull Request and merge the changes into his working branch.  He can then fetch the file via Git and run the Terraform file to spin up his desired cloud services.
-<details>
-<summary>Pull Request</summary>
-* Navigate to the opened Pull Request in your chosen repository.
-
-<img width="1440" alt="image" src="https://user-images.githubusercontent.com/19274822/157563344-eb446626-7d67-4cbf-969c-689fb8fe4299.png">
-<img width="1440" alt="image" src="https://user-images.githubusercontent.com/19274822/157563416-bc653023-aa5d-4100-8fb8-bba21b9cfef9.png">
-
-* Typically, there will be no merge conflicts and the file can be merged automatically.  Otherwise, Dave should follow normal protocol for merging with his main branch.
-
-<img width="1330" alt="image" src="https://user-images.githubusercontent.com/19274822/157563728-26a30c0c-2ac9-499f-bab4-cf86ea8910f6.png">
-<img width="709" alt="image" src="https://user-images.githubusercontent.com/19274822/157563828-3d82b297-d089-4c22-bf95-028683df6371.png">
-</details>
-
-<details>
-<summary>TODO: Running Terraform file to spin up Cloud services</summary>
-</details>
-
-## TODO: Troubleshooting
+Now you are probably tired of hearing about all the fun Dave is having with DevXP, so why don't you leave this page and start using it yourself! Find the tool [here](https://devxp.ca/). Have fun!
