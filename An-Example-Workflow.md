@@ -5,21 +5,34 @@ If you are tired of reading and would rather see the tool in action, take a look
 [<img src="https://user-images.githubusercontent.com/43152879/163626316-90717c17-e21f-450e-852d-ab28126b54c8.png" width="500" />](https://drive.google.com/file/d/1H_F8_e-6ZiGtTncqqFqk2Mcpewb5uYyJ/view?usp=sharing)
 
 # Meet Dave
-I would like you to meet Dave (you can find Dave's persona document [here](https://github.com/devxp-ca/devxp/blob/main/resources/personas/Dave_Persona.pdf)). Dave has been tasked with building his team's Terraform configuration so they can migrate their Cloud Infrastructure workflow.
+I would like you to meet Dave (you can find Dave's persona document [here](https://github.com/devxp-ca/devxp/blob/main/resources/personas/Dave_Persona.pdf)). Dave has been tasked with building his team's Terraform configuration so they can migrate their cloud infrastructure workflow.
+
+Dave's requirements are:
+* 4 EC2 medium instances running Linux
+* Two S3 buckets
+* One DynamoDB Database with a userID key
+* All resources inside a VPC and able to communicate with one another
 
 If you want to follow along with Dave, there are a few [prerequisites](https://github.com/devxp-ca/devxp/wiki/Tool-Manager-Configuration#prerequisites) you will need to take care of first.
 
 <details open="">
-<summary>First, Dave will sign in to DevXP via GitHub OAuth to authenticate the app to communicate with his repositories.</summary>
+<summary>First, Dave will sign in to DevXP via GitHub OAuth to authenticate the app to communicate with his repositories. (Click to close screenshots)</summary>
+<br/>
+<img width="931" alt="landingPage" src="https://user-images.githubusercontent.com/43152879/163634126-0e963231-7524-4a8c-a022-17aebc927897.png">
+<img width="320" alt="oauth" src="https://user-images.githubusercontent.com/43152879/163634020-b958595f-5be0-4ef2-998a-b839938b0e27.PNG">
 
-<img width="720" alt="image" src="https://user-images.githubusercontent.com/19274822/157558838-f43aff1c-1db7-4ac8-b08c-62b412211fad.png"> 
-<img width="287" alt="image" src="https://user-images.githubusercontent.com/19274822/157559077-de7101fa-bfa2-461b-a310-b6d0f97f4b6e.png">
+DevXP only uses these privileges to display your repos, and create a **temporary** branch in the repositories you choose to submit changes to when using DevXP. 
 </details>
 
 <details>
-<summary>Then, Dave will select the desired repository from the drop down. </summary>
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/19274822/157559609-034fbb14-4389-4a3c-ad51-dc04f6b53315.png">
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/19274822/157559672-8c90103f-efc8-435d-a8e3-37326811b988.png">
+<summary>The previous step will bring Dave to the Tool Manager page, where he can select the tool he would like to configure.</summary>
+<br/>
+<img width="946" alt="ToolManager" src="https://user-images.githubusercontent.com/43152879/163648305-c3b252c4-a7cf-4df6-b7b3-852092100f2a.png">
+<br/>
+Right now, DevXP only supports Terraform, but we plan to add more tools (reach out to us if you have a suggestion).
+
+Thankfully, that is what Dave is here for, so he clicks on the Terraform tool card.
+<br/>
 
 </details>
 
@@ -29,9 +42,7 @@ If you want to follow along with Dave, there are a few [prerequisites](https://g
 He decides to start with their current AWS configuration and to move from there: (Note: instance names must only contain lower-case letters.)
 <img width="403" alt="image" src="https://user-images.githubusercontent.com/19274822/157562369-635cdb44-060d-476d-8207-0d8ed02bfe62.png">
 
-* 4 EC2 medium instances running Linux
-* Two S3 buckets
-* One DynamoDB Database using the userID as the table key
+
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/19274822/157562265-0709b7ae-e15d-4f75-8a4c-65554f312800.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/19274822/157562506-024b7554-2ef0-4d26-a7bf-3143fe65e1f7.png">
